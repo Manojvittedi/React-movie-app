@@ -1,0 +1,36 @@
+
+
+.movie-table{
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.movie-table td,
+.movie-table th{
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+.movie-table th{
+    background-color: rgb(137, 138, 138);
+}
+.movie-table tr:hover{
+    background-color: rgb(209, 211, 211);
+}
+
+.genre-container{
+    background-color: rgb(188, 189, 191);
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px rgb(97, 96, 96);
+}
+.genre-btns{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+button{
+    width: 80px;
+    height: 40px;
+}
